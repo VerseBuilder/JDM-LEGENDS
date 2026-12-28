@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalle del Vehículo | JDM LEGENDS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="detail">
+  <header class="navbar">
+    <div class="nav-container nav-inline">
+      <a href="index.html" class="back-link">← Volver al catálogo</a>
+
+      <a href="index.html" class="brand">
+        <span class="brand-badge">JDM</span>
+        <span class="brand-name">LEGENDS</span>
+      </a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Menú lateral"></aside>
+    <div class="layout-main">
+        <main class="detail-wrapper">
+          <button id="prevCarBtn" class="side-arrow left-arrow" title="Auto anterior" aria-label="Auto anterior">
+            &#10094;
+          </button>
+
+          <article class="detail-card">
+            <div class="gallery-stage">
+              <img id="detailImage" src="" alt="Vehículo JDM" />
+              <span class="detail-counter" id="detailCounter">01 / 25</span>
+              <span class="kanji-tag kanji-tag--vertical detail-kanji" id="detailKanji" lang="ja"></span>
+            </div>
+
+            <div class="detail-info">
+              <div class="detail-meta">
+                <span class="detail-brand" id="detailBrand">MARCA</span>
+                <span class="detail-year" id="detailYear">1999</span>
+              </div>
+
+              <h1 class="detail-title" id="detailName">Cargando...</h1>
+              <p class="detail-nickname" id="detailNickname">Apodo</p>
+
+              <p class="detail-description" id="detailDescription"></p>
+
+              <h2 class="specs-heading">Especificaciones Técnicas</h2>
+              <div class="specs-table">
+                <div class="spec-row">
+                  <span class="spec-key">Motor</span>
+                  <span class="spec-val" id="detailEngine">-</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">Potencia</span>
+                  <span class="spec-val" id="detailPower">-</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">Tracción</span>
+                  <span class="spec-val" id="detailDrivetrain">-</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-key">Transmisión</span>
+                  <span class="spec-val" id="detailTransmission">-</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <button id="nextCarBtn" class="side-arrow right-arrow" title="Siguiente auto" aria-label="Siguiente auto">
+            &#10095;
+          </button>
+        </main>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="layout.js"></script>
+  <script src="autos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

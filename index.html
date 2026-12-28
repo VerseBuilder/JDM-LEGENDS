@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JDM LEGENDS | Catálogo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="catalog">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">JDM</span>
+        <span class="brand-name">LEGENDS</span>
+      </a>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Buscar por modelo, motor (2JZ, RB26) o año..."
+          autocomplete="off"
+        />
+      </div>
+
+      <a href="desarrollador.html" class="nav-link">Desarrollador</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Menú lateral"></aside>
+    <div class="layout-main">
+        <section class="hero">
+          <img
+            src="img/hero-jdm-legends.jpg"
+            alt="JDM Legends: Nissan Skyline GT-R R34 gris frente a un torii rojo, el monte Fuji y las calles de Tokio bajo la lluvia"
+            onerror="this.parentElement.style.display='none'"
+          />
+        </section>
+
+        <section class="promo" aria-labelledby="promoTitle">
+          <img
+            class="promo-image"
+            src="img/banner-gtr.jpg"
+            alt="Primer plano de la luz trasera y el emblema GT-R de un Nissan GT-R al atardecer"
+            onerror="this.style.display='none'"
+          />
+          <div class="promo-content">
+            <h2 class="promo-title" id="promoTitle">Leyendas que no se apagan.</h2>
+            <p class="promo-text">
+              25 íconos japoneses, uno por uno. Del Skyline al GR Yaris: turbos, rotativos
+              y VTEC que marcaron la calle, el rally y el drift. Entra, elige uno y revisa su ficha técnica.
+            </p>
+            <a class="btn" href="#catalogo">Ver catálogo</a>
+          </div>
+        </section>
+
+        <nav class="filter-bar" id="catalogo">
+          <div class="filter-container" id="brandFilters">
+            <button class="filter-btn active" data-brand="Todas">Todas</button>
+            <button class="filter-btn" data-brand="Nissan">Nissan</button>
+            <button class="filter-btn" data-brand="Toyota">Toyota</button>
+            <button class="filter-btn" data-brand="Honda">Honda</button>
+            <button class="filter-btn" data-brand="Mazda">Mazda</button>
+            <button class="filter-btn" data-brand="Mitsubishi">Mitsubishi</button>
+            <button class="filter-btn" data-brand="Subaru">Subaru</button>
+            <button class="filter-btn" data-brand="Lexus">Lexus</button>
+          </div>
+        </nav>
+
+        <main class="main-container">
+          <div class="catalog-top">
+            <div>
+              <div class="catalog-heading">
+                <span class="kanji-tag" lang="ja">伝説の車</span>
+                <h1 class="catalog-title">Catálogo de Vehículos JDM</h1>
+              </div>
+              <p class="catalog-subtitle">Pasa el cursor sobre una tarjeta y haz clic para ver su detalle</p>
+            </div>
+            <span id="resultsCount" class="results-badge">25 modelos</span>
+          </div>
+
+          <section id="catalogGrid" class="catalog-grid"></section>
+        </main>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="layout.js"></script>
+  <script src="autos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
